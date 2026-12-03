@@ -44,7 +44,7 @@
     "concepto": "Tarjeta Revolut",
     "tipo": "gasto",
     "categoria": "Deuda",
-    "monto": 90,
+    "monto": 65,
     "frecuencia": "mensual",
     "fechaInicio": "2026-10-01",
     "fechaFin": "2029-03-01"
