@@ -358,5 +358,15 @@
     "frecuencia": "puntual",
     "fechaInicio": "2026-11-24",
     "fechaFin": null
+  },
+  {
+    "id": 1797018147778,
+    "concepto": "Imprevistos Joana",
+    "tipo": "gasto",
+    "categoria": "Imprevisto",
+    "monto": 310,
+    "frecuencia": "puntual",
+    "fechaInicio": "2026-12-10",
+    "fechaFin": null
   }
 ]
