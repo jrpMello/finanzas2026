@@ -122,9 +122,9 @@
   {
     "id": 14,
     "concepto": "Alquiler",
-    "categoria": "Vivienda",
     "tipo": "gasto",
-    "monto": 710,
+    "categoria": "Vivienda",
+    "monto": 725,
     "frecuencia": "mensual",
     "fechaInicio": "2026-10-07",
     "fechaFin": null
