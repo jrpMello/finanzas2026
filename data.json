@@ -50,16 +50,6 @@
     "fechaFin": "2029-03-01"
   },
   {
-    "id": 6,
-    "concepto": "Seguro Dental",
-    "tipo": "gasto",
-    "categoria": "Suscripción",
-    "monto": 18,
-    "frecuencia": "mensual",
-    "fechaInicio": "2026-10-01",
-    "fechaFin": "2026-12-01"
-  },
-  {
     "id": 7,
     "concepto": "Préstamo Cofidis",
     "tipo": "gasto",
